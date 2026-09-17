@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ship Log support</title>
+<meta name="description" content="Getting started with Ship Log, connecting Claude Code, and answers to common questions.">
+<meta property="og:title" content="Ship Log support">
+<meta property="og:description" content="Getting started with Ship Log, connecting Claude Code, and answers to common questions.">
+<meta property="og:image" content="https://sidebyrner.github.io/shiplog/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/icon-1024.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<nav><a class="brand" href="./"><img src="assets/favicon.png" alt="">Ship Log</a><div class="links"><a href="support.html">Support</a><a href="privacy.html">Privacy</a></div></nav>
+<main class="doc">
+<h1>Support</h1>
+<p>Questions, bugs or ideas: email <a href="mailto:hello@connorbyrne.net">hello@connorbyrne.net</a>, use Settings → Send feedback in the app, or send feedback from TestFlight (take a screenshot in the app).</p>
+
+<h2>Getting started</h2>
+<ol>
+  <li><strong>Mac:</strong> open Ship Log. Setup asks where your code lives, offers to import your git repos as projects, and can connect Claude Code.</li>
+  <li><strong>iPhone:</strong> install from TestFlight and sign in to the same iCloud account. Projects appear within a minute.</li>
+  <li>Give each in-progress project a next step: a literal first move you could start cold.</li>
+  <li>Each day, open Today (or read the morning brief) and do the pick.</li>
+</ol>
+
+<h2>Connecting Claude Code</h2>
+<p>In Ship Log for Mac → Settings → Claude Code, each switch shows exactly what it changes:</p>
+<ul>
+  <li><strong>Log Claude Code sessions</strong> adds one Stop hook to <code>~/.claude/settings.json</code> (your original is backed up) and links the <code>pcc</code> command at <code>~/.local/bin/pcc</code>.</li>
+  <li><strong>Teach Claude about Ship Log</strong> installs the <code>project-portfolio</code> skill, so Claude can pick today's work, record sessions and set next steps, and draft build-in-public posts.</li>
+  <li><strong>Start plans with a TL;DR</strong> adds a short marked section to <code>~/.claude/CLAUDE.md</code>.</li>
+</ul>
+<p>Turning a switch off removes only what Ship Log added. If your shell can't find <code>pcc</code>, add <code>~/.local/bin</code> to your PATH (Settings shows the command).</p>
+
+<h2>FAQ</h2>
+<p><strong>Does Ship Log cost anything or use my Claude API key?</strong> No. The beta is free, and Ship Log never calls the Claude API. Costs it shows are API-equivalent estimates from your Claude Code session files, at Anthropic's list prices.</p>
+<p><strong>Why is time and cost empty on my iPhone?</strong> Those come from Ship Log for Mac, which reads Claude Code on your Mac and syncs the numbers through iCloud.</p>
+<p><strong>Can I keep my projects in git?</strong> Yes. Settings → Project files → Mirror to a folder writes one JSON file per project into a folder you choose.</p>
+<p><strong>How do I get my data out?</strong> Settings → Export all data saves everything as plain files.</p>
+<p><strong>Does it post to social media?</strong> Never by itself. Share progress drafts a post and image; you copy or share them.</p>
+</main>
+<footer>© 2026 Connor Byrne · <a href="mailto:hello@connorbyrne.net">hello@connorbyrne.net</a> · <a href="privacy.html">Privacy</a> · <a href="support.html">Support</a><br>Ship Log is not affiliated with Anthropic. Claude and Claude Code are trademarks of Anthropic, PBC.</footer>
+</div>
+</body>
+</html>
